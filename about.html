@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KFC | About</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/handlebars.js/4.7.8/handlebars.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <style>
+    .about-content {
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      color: white;
+    }
+    .about-content h2 {
+      font-size: 3.5em;
+      font-weight: 300;
+      margin-bottom: 20px;
+    }
+    .about-content h2 span {
+      font-weight: 700;
+    }
+    .about-content p {
+      font-size: 1.2em;
+      line-height: 1.6;
+      margin-bottom: 25px;
+    }
+    .about-content img {
+      width: 100%;
+      max-width: 500px;
+      border-radius: 12px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <section class="main">
+    <div id="app"></div>
+  </section>
+
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+  <script src="js/main.js"></script>
+
+  <script type="text/x-handlebars-template" id="page-template">
+    {{> header}}
+    <div class="about-content">
+      <h2>About <span>KFC</span></h2>
+      <p>
+        Founded in 1952, Kentucky Fried Chicken (KFC) is the world’s most famous chicken restaurant chain.
+        Our secret recipe of 11 herbs and spices, created by Colonel Harland Sanders, remains unchanged to this day.
+      </p>
+      <p>
+        We serve over 23 million customers every day in more than 145 countries.
+        At KFC, we believe in bringing people together over delicious, freshly prepared food.
+      </p>
+      <img src="images/fried_chicken.png" alt="KFC Original Recipe">
+    </div>
+    {{> footer}}
+  </script>
+</body>
+</html>
